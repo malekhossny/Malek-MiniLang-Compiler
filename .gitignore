@@ -1,0 +1,6 @@
+*.class
+GeneratedProgram.java
+.vscode/
+.idea/
+.DS_Store
+
